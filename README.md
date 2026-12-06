@@ -78,6 +78,8 @@ and modern technologies.
 
 - LinkedIn: (https://www.linkedin.com/in/emanual-chauhan-528390290?utm_source=share_via&utm_content=profile&utm_medium=member_android)
 - GitHub: https://github.com/emmy-deep
+- Instagram: https://www.instagram.com/its_emmy.143?hvrq=MXhyc296cGh1MmRyaQ==
+- mail: emmanuelchauhan92@gmail.com
 
 ---
 
