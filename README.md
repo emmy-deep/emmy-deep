@@ -3,6 +3,24 @@
   <img src="github-banner1.png" width="100%" alt="Emmy Deep - Developer Banner"/>
 </p>
 
+<h2 align="center">⚡ Technologies & Tools</h2>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,php,java,javascript,dart,cs,flutter,unity,android,mysql,git,github,vscode,androidstudio&perline=7" />
+</p>
+
+<h2 align="center">🌐 Connect With Me</h2>
+
+<p align="center">
+  <a href="https://github.com/emmy-deep">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://www.linkedin.com/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+</p>
+
+
 <h1 align="center">Hi 👋, I'm Emanual</h1>
 
 <h3 align="center">
