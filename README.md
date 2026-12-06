@@ -1,4 +1,7 @@
-<h1 align="center">Hi 👋, I'm Emanual</h1>
+
+<p align="center">
+  <img src="./banner.svg" alt="Emanual Chauhan - Game Developer banner" width="100%"/>
+</p><h1 align="center">Hi 👋, I'm Emanual</h1>
 
 <h3 align="center">
 Software Engineer | Android Developer | Game Developer
