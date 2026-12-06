@@ -1,9 +1,3 @@
-
-<p align="center">
-  <img src="github-banner1.png" width="100%" alt="Emmy Deep - Developer Banner"/>
-</p>
-
-
 <h2 align="center">⚡ Technologies & Tools</h2>
 
 <p align="center">
