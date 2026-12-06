@@ -1,4 +1,3 @@
-
 <p align="center">
   <img src="./banner.svg" alt="Emanual Chauhan - Game Developer banner" width="100%"/>
 </p><h1 align="center">Hi 👋, I'm Emanual</h1>
