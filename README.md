@@ -1,4 +1,8 @@
 
+<p align="center">
+  <img src="github-banner1.png" width="100%" alt="Emmy Deep - Developer Banner"/>
+</p>
+
 <h1 align="center">Hi 👋, I'm Emanual</h1>
 
 <h3 align="center">
