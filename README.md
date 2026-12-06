@@ -1,0 +1,86 @@
+
+<h1 align="center">Hi 👋, I'm Emanual</h1>
+
+<h3 align="center">
+Software Engineer | Android Developer | Game Developer
+</h3>
+
+<p align="center">
+Building innovative applications, interactive games
+and technology-driven solutions.
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Software+Engineer;Android+App+Developer;Game+Developer;Creative+Problem+Solver" />
+</p>
+
+---
+
+## 🚀 About Me
+
+- 💻 Software Engineer
+- 📱 Android Application Developer
+- 🎮 Game Developer
+- 🌱 Constantly learning new technologies
+- 🔭 Working on innovative applications and games
+- 🎯 Interested in building scalable and interactive products
+
+---
+
+## 🛠️ Tech Stack
+
+**Languages**
+- Python
+- PHP
+- Java
+- JavaScript
+- Dart
+- C#
+
+**Development Tools**
+- Flutter
+- Unity
+- Android Studio
+- VS Code
+- Git & GitHub
+- MySQL
+
+---
+
+## 🎮 Featured Projects
+
+### 🚀 BOX BLAST
+Futuristic arcade shooting game with levels, enemies,
+customization and interactive gameplay.
+
+### 🚚 FleetOps
+Fleet and field service management platform.
+
+### 📱 Android Applications
+Developing Android applications with Flutter
+and modern technologies.
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=emmy-deep&show_icons=true&theme=tokyonight" />
+</p>
+
+<p align="center">
+<img src="https://streak-stats.demolab.com?user=emmy-deep&theme=tokyonight" />
+</p>
+
+---
+
+## 🌐 Connect With Me
+
+- LinkedIn: (https://www.linkedin.com/in/emanual-chauhan-528390290?utm_source=share_via&utm_content=profile&utm_medium=member_android)
+- GitHub: https://github.com/emmy-deep
+
+---
+
+<p align="center">
+  <b>Building. Learning. Innovating. 🚀</b>
+</p>
