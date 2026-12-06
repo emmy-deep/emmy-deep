@@ -3,11 +3,17 @@
   <img src="github-banner1.png" width="100%" alt="Emmy Deep - Developer Banner"/>
 </p>
 
+
 <h2 align="center">⚡ Technologies & Tools</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,php,java,javascript,dart,cs,flutter,unity,android,mysql,git,github,vscode,androidstudio&perline=7" />
+  <img src="https://skillicons.dev/icons?i=python,php,java,javascript,dart,cs,flutter,unity,mysql,git,github,vscode,androidstudio&perline=7" />
 </p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Android%20Development-3DDC84?style=for-the-badge&logo=android&logoColor=white"/>
+</p>
+
 
 <h2 align="center">🌐 Connect With Me</h2>
 
