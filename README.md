@@ -15,6 +15,18 @@
 </p>
 
 
+<h2 align="center">📊 GitHub Analytics</h2>
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=emmy-deep&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=emmy-deep&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=emmy-deep&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+
 <h2 align="center">🌐 Connect With Me</h2>
 
 <p align="center">
